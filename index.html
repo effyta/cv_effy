@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>MI CV - Effy Rodriguez</title>
+</head>
+<body>
+    <div class="container my-4">
+
+        <header class="d-flex align-items-center gap-4 mb-4">
+            <div class="contenedor-perfil text-center">
+                <!-- Imagen por defecto real que sí carga desde internet -->
+                <img id="vistaPrevia" class="profile-img foto-perfil" src="https://picsum.photos" alt="Foto de perfil" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover;">
+                
+                <!-- Input oculto para conectar con el script.js -->
+                <input type="file" id="selectorArchivo" accept="image/*" style="display: none;">
+                
+                <!-- Botón para activar la subida -->
+                <button class="btn btn-outline-primary btn-sm d-block mt-2 mx-auto" onclick="document.getElementById('selectorArchivo').click()">Cambiar foto</button>
+            </div>
+
+            <h1>Mi CV</h1>
+        </header>
+
+        <section class="info">
+            <h2>Información Personal</h2>
+            <p><strong>Nombre:</strong> Effy Rodriguez</p> 
+            <p><strong>Email:</strong> effyrodriguez2@gmail.com</p>
+            <p><strong>Teléfono:</strong> 9843202709</p>
+        </section>
+
+        <section class="experiencia">
+            <h2>Experiencia Laboral</h2>
+            <div>
+                <h3>Mi primera chamba</h3>
+                <p>Septiembre 2025 - presente</p>
+                <ul>
+                    <li>Salvar el cuatrimestre</li>
+                    <li>No desvanecer en el intento</li>
+                    <li>Hacer integradora</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="educación">
+            <h2>Educación</h2>
+            <div>
+                <h3>UTRM</h3>
+                <p>Septiembre 2024 - presente</p>
+                <p>TSU en Tecnologías de la Información área Entornos Virtuales y Negocios Digitales</p>
+            </div>
+            <div>
+                <h3>Colegio de Bachilleres del Estado de Yucatán</h3>
+                <p>Agosto - Enero</p>
+                <p>Técnico superior en Administración de empresas</p>
+            </div>
+        </section>
+
+        <section class="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>Inkscape</li>
+                <li>GIMP</li>
+                <li>Blender</li>
+                <li>Figma</li>
+                <li>Audacity</li>
+            </ul>
+        </section>
+        
+        <button id="toggleInfo" class="btn btn-secondary mt-3">Ocultar Información Personal</button>
+    </div>
+
+    <!-- Script único al final de la página -->
+    <script src="script.js"></script>
+</body>
+</html>
