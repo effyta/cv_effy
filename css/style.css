@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
 
 * {
     box-sizing: border-box;
@@ -8,100 +8,77 @@
 
 body {
     font-family: "Roboto", sans-serif;
-    line-height: 1.6;
     background-color: #f0f2f5;
     color: #333;
 }
 
+
 .container {
     max-width: 800px;
     margin: 20px auto;
-    padding: 20px;
-    background-color: white;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    background: white;
     border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
 }
+
 
 header {
-    background: linear-gradient(135deg, #667eae 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #667eae, #764ba2);
     color: white;
-    padding: 40px 20px;
+    padding: 30px 15px;
     text-align: center;
     border-radius: 8px 8px 0 0;
-    margin-bottom: 20px;
 }
 
-header h1 {
-    margin: 0;
-    font-size: 2.5em;
-}
 
 .profile-img {
-    width: 150px;
-    height: 150px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
-    margin: 0 auto 20px;
-    display: block;
     object-fit: cover;
     border: 4px solid white;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-}
-
-.info, .experiencia, .educación, .habilidades {
-    margin-bottom: 30px;
-    padding: 20px;
-    background-color: #fff;
-    border-radius: 8px;
-    border: 1px solid #e2e8f0;
-}
-
-h2 {
-    color: #4a5568;
-    border-bottom: 2px solid #4a5568;
-    padding-bottom: 10px;
     margin-bottom: 15px;
+    cursor: pointer;
+    background-color: #ddd;
 }
 
-h3 {
-    color: #2d3748;
-    margin-bottom: 10px;
+
+.info, .experience, .educacion, .habilidades {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
 }
+
 
 .habilidades ul {
-    list-style-type: none;
-    padding: 0;
     display: flex;
     flex-wrap: wrap;
+    list-style: none;
 }
 
 .habilidades li {
-    background-color: #e2e8f0;
-    color: #4a5568;
-    padding: 5px 15px;
+    background: #e2e8f0;
     margin: 5px;
-    border-radius: 15px;
-    font-size: 0.9em;
+    padding: 5px 10px;
+    border-radius: 10px;
 }
+
 
 #toggleInfo {
-    background-color: #4a5568;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s;
-    display: block;
-    width: 100%;
     margin-top: 20px;
-    font-weight: bold;
+    width: 100%;
 }
 
-#toggleInfo:hover {
-    background-color: #2d3748;
-}
 
-/* Clase para que el JavaScript oculte la sección */
 .oculto {
     display: none;
+}
+
+@media (min-width: 768px) {
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
 }
